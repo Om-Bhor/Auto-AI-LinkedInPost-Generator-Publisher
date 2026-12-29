@@ -1,9 +1,12 @@
 cryptography==45.0.5
 langchain
 langgraph
+langsmith
 langchain-groq
 langchain-google-genai
 pydantic
 pydantic-core
+composio
+composio-langchain
 python-dotenv
 ipykernel
